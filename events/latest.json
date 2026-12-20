@@ -1,5 +1,655 @@
 [
   {
+    "id": "tg-intelslava-100143",
+    "type": "battle",
+    "title": "🇺🇦🇷🇺⚡️ — Ukraine has attacked a service bus on the Novorossiya highway in th",
+    "description": "🇺🇦🇷🇺⚡️ — Ukraine has attacked a service bus on the Novorossiya highway in the Zaporozhye Region carrying 11 passengers and wounded three people\n\n- Governor Yevgeny Balitsky said.\n\n@IntelSlava",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T23:15:51+00:00",
+    "source": "Telegram: Intel Slava Z",
+    "metadata": {
+      "telegramChannel": "intelslava",
+      "telegramChannelName": "Intel Slava Z",
+      "telegramPostId": "intelslava/100143",
+      "bias": "pro-russian",
+      "weight": 3,
+      "telegramUrl": "https://t.me/intelslava/100143",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:34.859Z",
+    "createdAt": "2026-12-20T00:34:34.859Z"
+  },
+  {
+    "id": "tg-intelslava-100144",
+    "type": "strike",
+    "title": "🇷🇺🇺🇦⚡️ — Drone operators from the 144th Guards Motor Rifle Division are dest",
+    "description": "🇷🇺🇺🇦⚡️ — Drone operators from the 144th Guards Motor Rifle Division are destroying Ukrainian personnel, robotic systems, and dugouts west of the settlement of Koroviy Yar, weakening the enemy&#39;s defences.\n\nAirspace is being protected by crews of the 673rd Separate Anti-Aircraft Missile Battalion, which are neutralizing Ukrainian reconnaissance and strike UAVs.\n\n@IntelSlava",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T23:30:35+00:00",
+    "source": "Telegram: Intel Slava Z",
+    "metadata": {
+      "telegramChannel": "intelslava",
+      "telegramChannelName": "Intel Slava Z",
+      "telegramPostId": "intelslava/100144",
+      "bias": "pro-russian",
+      "weight": 3,
+      "telegramUrl": "https://t.me/intelslava/100144",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:34.859Z",
+    "createdAt": "2026-12-20T00:34:34.859Z"
+  },
+  {
+    "id": "tg-intelslava-100146",
+    "type": "battle",
+    "title": "🇺🇦🇷🇺⚡️ — Uninterrupted attacks on southern Russia continue.",
+    "description": "🇺🇦🇷🇺⚡️ — Uninterrupted attacks on southern Russia continue.\nObviously, the Crimean Bridge won&#39;t be left alone either.\n\nA large number of UAVs have been spotted in Krasnodar Krai and Crimea.\n\n@IntelSlava",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T23:44:42+00:00",
+    "source": "Telegram: Intel Slava Z",
+    "metadata": {
+      "telegramChannel": "intelslava",
+      "telegramChannelName": "Intel Slava Z",
+      "telegramPostId": "intelslava/100146",
+      "bias": "pro-russian",
+      "weight": 3,
+      "telegramUrl": "https://t.me/intelslava/100146",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:34.859Z",
+    "createdAt": "2026-12-20T00:34:34.859Z"
+  },
+  {
+    "id": "tg-intelslava-100147",
+    "type": "civilian_attack",
+    "title": "🇺🇦🇷🇺⚡️ — The Ukrainian military shelled residential areas in the Donetsk Peo",
+    "description": "🇺🇦🇷🇺⚡️ — The Ukrainian military shelled residential areas in the Donetsk People’s Republic (DPR) 11 times over the past 24 hours, a civilian was killed and five more sustained wounds, the department for documenting Ukraine’s war crimes at the DPR head’s office and government said in a statement.\n\n@IntelSlava",
+    "location": {
+      "lat": 48.0159,
+      "lng": 37.8028
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-20T00:01:59+00:00",
+    "source": "Telegram: Intel Slava Z",
+    "metadata": {
+      "telegramChannel": "intelslava",
+      "telegramChannelName": "Intel Slava Z",
+      "telegramPostId": "intelslava/100147",
+      "bias": "pro-russian",
+      "weight": 3,
+      "telegramUrl": "https://t.me/intelslava/100147",
+      "region": "Donetsk Oblast"
+    },
+    "lastUpdated": "2026-12-20T00:34:34.859Z",
+    "createdAt": "2026-12-20T00:34:34.859Z"
+  },
+  {
+    "id": "tg-intelslava-100151",
+    "type": "strike",
+    "title": "🇺🇦❌🇷🇺 — Hours into the attack, Russian air defences are still engaging Ukrai",
+    "description": "🇺🇦❌🇷🇺 — Hours into the attack, Russian air defences are still engaging Ukrainian drones targeting the Kerch Bridge in Crimea.\n\nUkraine appears determined to destroy the bridge.\n\n@IntelSlava",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-20T00:20:17+00:00",
+    "source": "Telegram: Intel Slava Z",
+    "metadata": {
+      "telegramChannel": "intelslava",
+      "telegramChannelName": "Intel Slava Z",
+      "telegramPostId": "intelslava/100151",
+      "bias": "pro-russian",
+      "weight": 3,
+      "telegramUrl": "https://t.me/intelslava/100151",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:34.859Z",
+    "createdAt": "2026-12-20T00:34:34.859Z"
+  },
+  {
+    "id": "tg-boris_rozhin-237510",
+    "type": "strike",
+    "title": "Герои СВО: позывной Жук",
+    "description": "Герои СВО: позывной Жук\n\nНа СВО с февраля 2022 года. Первый бой принял под Киевом, отбив атаку противника из засады. Участвовал в боях под Изюмом (ДНР), где вёл разведку боем в лесах и зачищал их от растяжек или ловушек.\n\n«Противник, образно говоря, может вообще с любого места открыть огонь. Опасно. Зачистка — это намного опаснее, чем штурмовые действия», — отметил Жук в интервью спецкору RT Александру Пискунову @frontovaR_kitchen.\n\nОтбивал вторжение ВСУ в Курскую область. При освобождении регио",
+    "location": {
+      "lat": 50.4501,
+      "lng": 30.5234
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:47:01+00:00",
+    "source": "Telegram: Colonel Cassad",
+    "metadata": {
+      "telegramChannel": "boris_rozhin",
+      "telegramChannelName": "Colonel Cassad",
+      "telegramPostId": "boris_rozhin/237510",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/boris_rozhin/237510",
+      "region": "Kyiv"
+    },
+    "lastUpdated": "2026-12-20T00:34:40.048Z",
+    "createdAt": "2026-12-20T00:34:40.048Z"
+  },
+  {
+    "id": "tg-boris_rozhin-237511",
+    "type": "battle",
+    "title": "ZALA Z-16 ведут объективный контроль работы дальнобойных ударных БПЛА",
+    "description": "ZALA Z-16 ведут объективный контроль работы дальнобойных ударных БПЛА\n\nРазведывательные ZALA Z-16 в паре с дальнобойными ударными БПЛА стали одной из рабочих связок на СВО. Разведчики ZALA транслируют изображение на расстоянии более 100 км, обладают устойчивостью к РЭБ, что позволяет часами вести разведку в глубоком тылу и передавать видеоданные даже при интенсивном противодействии. Кроме того, интеллектуальная бортовая платформа «АРСЕНАЛ» обрабатывает видеопоток и тепловизионные данные прямо на",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T22:03:01+00:00",
+    "source": "Telegram: Colonel Cassad",
+    "metadata": {
+      "telegramChannel": "boris_rozhin",
+      "telegramChannelName": "Colonel Cassad",
+      "telegramPostId": "boris_rozhin/237511",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/boris_rozhin/237511",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:40.048Z",
+    "createdAt": "2026-12-20T00:34:40.048Z"
+  },
+  {
+    "id": "tg-boris_rozhin-237515",
+    "type": "strike",
+    "title": "Пентагон ускоренно адаптирует беспилотные системы под условия массированного РЭБ",
+    "description": "Пентагон ускоренно адаптирует беспилотные системы под условия массированного РЭБ, делая ставку на живучесть и автономность.\n\nСреди уникальных разработок, прошедших полигонные испытания в ноябре: беспроводная подзарядка дронов в полете по лазерному лучу, рои без радиоизлучения и GPS, реактивные БпЛА вертикального взлета, воздушные квантовые магнитометры для поиска замаскированной техники, пассивные акустические посты пеленгации, защита систем управления дронами американских ССО от взлома.\n\nПодроб",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-20T00:05:04+00:00",
+    "source": "Telegram: Colonel Cassad",
+    "metadata": {
+      "telegramChannel": "boris_rozhin",
+      "telegramChannelName": "Colonel Cassad",
+      "telegramPostId": "boris_rozhin/237515",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/boris_rozhin/237515",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:40.048Z",
+    "createdAt": "2026-12-20T00:34:40.048Z"
+  },
+  {
+    "id": "tg-dva_majors-103692",
+    "type": "strategic",
+    "title": "Феликс Эдмундович, Вас не хватает&#33;...",
+    "description": "Феликс Эдмундович, Вас не хватает&#33;...\n\n🎵NeuroMaestro  - Возвращаться пора\n\n🖋Дорогие Майоры послушайте песню нашего коллеги из Мурманска и опубликуйте её пожалуйста 20 декабря на наш общий праздник&#33; \n\nhttps://t.me/neuromaestro_lab\n\n«День чекиста»&nbsp;— это неофициальное название профессионального праздника сотрудников органов государственной безопасности. Официально он называется&nbsp;День работника органов безопасности Российской Федерации&nbsp;и отмечается ежегодно&nbsp;20 декабря.\n\n",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:01:20+00:00",
+    "source": "Telegram: Two Majors",
+    "metadata": {
+      "telegramChannel": "dva_majors",
+      "telegramChannelName": "Two Majors",
+      "telegramPostId": "dva_majors/103692",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/dva_majors/103692",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:41.947Z",
+    "createdAt": "2026-12-20T00:34:41.947Z"
+  },
+  {
+    "id": "tg-dva_majors-103693",
+    "type": "strike",
+    "title": "Всю ночь идет сражение за Крымский мост. Противник кинул колоссальные силы на на",
+    "description": "Всю ночь идет сражение за Крымский мост. Противник кинул колоссальные силы на направление. Непрерывный бой идет уже много часов. Враг посылает волну за волной.\n\nПри обнаруженни неразорвавшихся БПЛА немедленно покинуть местность, занять укрытия, информировать саперов. На боевых частях дронов стоят гироскопические джоники или таймеры. \n\n⚡️Два майора\n⭐️Два майора в МАХ",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-20T00:01:09+00:00",
+    "source": "Telegram: Two Majors",
+    "metadata": {
+      "telegramChannel": "dva_majors",
+      "telegramChannelName": "Two Majors",
+      "telegramPostId": "dva_majors/103693",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/dva_majors/103693",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:41.947Z",
+    "createdAt": "2026-12-20T00:34:41.947Z"
+  },
+  {
+    "id": "tg-RVvoenkor-129541",
+    "type": "strike",
+    "title": "‼️🇷🇺🏴‍☠Идёт сражение у Крымского моста",
+    "description": "‼️🇷🇺🏴‍☠Идёт сражение у Крымского моста\n\n▪️Враг предпринимает массированную атаку, взрывы гремят около двух часов. Силы ПВО сбили многие десятки дронов и группу ракет.\n▪️Также идёт налёт на Краснодар.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T23:45:51+00:00",
+    "source": "Telegram: Operation Z (RV)",
+    "metadata": {
+      "telegramChannel": "RVvoenkor",
+      "telegramChannelName": "Operation Z (RV)",
+      "telegramPostId": "RVvoenkor/129541",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/RVvoenkor/129541",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:43.713Z",
+    "createdAt": "2026-12-20T00:34:43.713Z"
+  },
+  {
+    "id": "tg-voenkorKotenok-79038",
+    "type": "strategic",
+    "title": "Над Запорожской областью снова фиксируются попытки массового пролёта БпЛА против",
+    "description": "Над Запорожской областью снова фиксируются попытки массового пролёта БпЛА противника в направлении Утлюкского лимана, а также в направлении Обиточного и Бердянского заливов.\n\nФиксация с юга над Черным морем, в обход Крыма.\n\nРвутся к мосту, тестируя нашу ПВО.\n\nПодпишись в MAX\n@voenkorKotenok",
+    "location": {
+      "lat": 47.8388,
+      "lng": 35.1396
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:17:57+00:00",
+    "source": "Telegram: Voenkor Kotenok",
+    "metadata": {
+      "telegramChannel": "voenkorKotenok",
+      "telegramChannelName": "Voenkor Kotenok",
+      "telegramPostId": "voenkorKotenok/79038",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/voenkorKotenok/79038",
+      "region": "Zaporizhia Oblast"
+    },
+    "lastUpdated": "2026-12-20T00:34:45.448Z",
+    "createdAt": "2026-12-20T00:34:45.448Z"
+  },
+  {
+    "id": "tg-voenkorKotenok-79039",
+    "type": "strike",
+    "title": "Здания, превращенные в ПВД ВСУ в н.п. Дергачи Харьковской области (одно на Научн",
+    "description": "Здания, превращенные в ПВД ВСУ в н.п. Дергачи Харьковской области (одно на Научной ул. на западной окраине) после ракетного удара ВС РФ.\n\nПодпишись в MAX\n@voenkorKotenok",
+    "location": {
+      "lat": 49.9935,
+      "lng": 36.2304
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T22:03:11+00:00",
+    "source": "Telegram: Voenkor Kotenok",
+    "metadata": {
+      "telegramChannel": "voenkorKotenok",
+      "telegramChannelName": "Voenkor Kotenok",
+      "telegramPostId": "voenkorKotenok/79039",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/voenkorKotenok/79039",
+      "region": "Kharkiv Oblast"
+    },
+    "lastUpdated": "2026-12-20T00:34:45.448Z",
+    "createdAt": "2026-12-20T00:34:45.448Z"
+  },
+  {
+    "id": "tg-voenkorKotenok-79043",
+    "type": "strike",
+    "title": "Противник пытается нанести ракетный удар в районе Крымского моста. ",
+    "description": "Противник пытается нанести ракетный удар в районе Крымского моста. \n\nПодпишись в MAX\n@voenkorKotenok",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T22:27:36+00:00",
+    "source": "Telegram: Voenkor Kotenok",
+    "metadata": {
+      "telegramChannel": "voenkorKotenok",
+      "telegramChannelName": "Voenkor Kotenok",
+      "telegramPostId": "voenkorKotenok/79043",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/voenkorKotenok/79043",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:45.448Z",
+    "createdAt": "2026-12-20T00:34:45.448Z"
+  },
+  {
+    "id": "tg-swodki-642115",
+    "type": "strategic",
+    "title": "Снимок Крымского моста в высоком разрешении. Одну ж/д ветку действительно превра",
+    "description": "Снимок Крымского моста в высоком разрешении. Одну ж/д ветку действительно превратили в автомобильную дорогу. Так что проезд автомобильного транспорта уже организован в технологических целях. Быть добру&#33;",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:05:23+00:00",
+    "source": "Telegram: SWODKI",
+    "metadata": {
+      "telegramChannel": "swodki",
+      "telegramChannelName": "SWODKI",
+      "telegramPostId": "swodki/642115",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/swodki/642115",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:48.964Z",
+    "createdAt": "2026-12-20T00:34:48.964Z"
+  },
+  {
+    "id": "tg-swodki-642117",
+    "type": "strike",
+    "title": "Ракетный удар по российскому подразделению на линии фронта.",
+    "description": "Ракетный удар по российскому подразделению на линии фронта.\n\nБудни фронта.",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:22:42+00:00",
+    "source": "Telegram: SWODKI",
+    "metadata": {
+      "telegramChannel": "swodki",
+      "telegramChannelName": "SWODKI",
+      "telegramPostId": "swodki/642117",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/swodki/642117",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:48.964Z",
+    "createdAt": "2026-12-20T00:34:48.964Z"
+  },
+  {
+    "id": "tg-swodki-642121",
+    "type": "battle",
+    "title": "Крымский мост снова под атакой.",
+    "description": "Крымский мост снова под атакой.\n\nВблизи активно работает ПВО.",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T22:12:47+00:00",
+    "source": "Telegram: SWODKI",
+    "metadata": {
+      "telegramChannel": "swodki",
+      "telegramChannelName": "SWODKI",
+      "telegramPostId": "swodki/642121",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/swodki/642121",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:48.964Z",
+    "createdAt": "2026-12-20T00:34:48.964Z"
+  },
+  {
+    "id": "tg-swodki-642124",
+    "type": "strike",
+    "title": "❗️🇷🇺🏴‍☠Идёт сражение у Крымского моста",
+    "description": "❗️🇷🇺🏴‍☠Идёт сражение у Крымского моста\n\n▪️Враг предпринимает массированную атаку, взрывы гремят около двух часов. Силы ПВО сбили многие десятки дронов и группу ракет.\n▪️Также идёт налёт на Краснодар.",
+    "location": {
+      "lat": 44.9521,
+      "lng": 34.1024
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-20T00:13:26+00:00",
+    "source": "Telegram: SWODKI",
+    "metadata": {
+      "telegramChannel": "swodki",
+      "telegramChannelName": "SWODKI",
+      "telegramPostId": "swodki/642124",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/swodki/642124",
+      "region": "Crimea"
+    },
+    "lastUpdated": "2026-12-20T00:34:48.964Z",
+    "createdAt": "2026-12-20T00:34:48.964Z"
+  },
+  {
+    "id": "tg-SolovievLive-397457",
+    "type": "civilian_attack",
+    "title": "🖥️ Заключению мира на Украине препятствуют украинские политики, которые «слепо ",
+    "description": "🖥️ Заключению мира на Украине препятствуют украинские политики, которые «слепо слушают крупных европейских сторонников войны», в частности из Германии. За это они получают «практически неограниченные финансовые ресурсы и возможность править без демократических выборов». В этом уверен премьер Словакии Роберт Фицо. \n\n«Снова повторю, что ни на секунду не сомневаюсь, что граждане Украины желают быстрого и справедливого мира, хотя его достижение потребует больших компромиссов и уступок. Если здесь е",
+    "location": {
+      "lat": 50.4501,
+      "lng": 30.5234
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:22:01+00:00",
+    "source": "Telegram: Solovyov Live",
+    "metadata": {
+      "telegramChannel": "SolovievLive",
+      "telegramChannelName": "Solovyov Live",
+      "telegramPostId": "SolovievLive/397457",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/SolovievLive/397457",
+      "region": "Kyiv"
+    },
+    "lastUpdated": "2026-12-20T00:34:54.309Z",
+    "createdAt": "2026-12-20T00:34:54.309Z"
+  },
+  {
+    "id": "tg-SolovievLive-397465",
+    "type": "strategic",
+    "title": "Украина стала «бесспорной европейской столицей телефонного мошенничества» — CNN ",
+    "description": "Украина стала «бесспорной европейской столицей телефонного мошенничества» — CNN  Американский телеканал выпустил масштабное расследование о деятельности украинских мошеннических кол-центров, жертвы которых потеряли десятки миллиардов долларов.  «Их свидетельства…",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-20T00:12:01+00:00",
+    "source": "Telegram: Solovyov Live",
+    "metadata": {
+      "telegramChannel": "SolovievLive",
+      "telegramChannelName": "Solovyov Live",
+      "telegramPostId": "SolovievLive/397465",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/SolovievLive/397465",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:34:54.309Z",
+    "createdAt": "2026-12-20T00:34:54.309Z"
+  },
+  {
+    "id": "tg-tassagency_en-101934",
+    "type": "battle",
+    "title": "❗️Conflict Overview: December 19:",
+    "description": "❗️Conflict Overview: December 19:\n&nbsp;&nbsp;\n▪️ The new US&nbsp;Congress controlled by&nbsp;the Democratic Party intends to&nbsp;thoroughly investigate the circumstances of&nbsp;the start of&nbsp;the US-Israeli war against Iran, said Chris Coons (a&nbsp;Democrat from Delaware), the future chair of&nbsp;the Senate Foreign Relations Committee\n&nbsp;\n▪️ The US Department of War does not believe that the United States is stuck in a war against Iran, Deputy Secretary of War for Political Affairs El",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:33:05+00:00",
+    "source": "Telegram: TASS English",
+    "metadata": {
+      "telegramChannel": "tassagency_en",
+      "telegramChannelName": "TASS English",
+      "telegramPostId": "tassagency_en/101934",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/tassagency_en/101934",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:35:16.383Z",
+    "createdAt": "2026-12-20T00:35:16.383Z"
+  },
+  {
+    "id": "tg-tassagency_en-101935",
+    "type": "strategic",
+    "title": "The United States and its allies must be prepared for a possible simultaneous co",
+    "description": "The United States and its allies must be prepared for a possible simultaneous confrontation with several adversaries in various regions, Deputy Secretary of Defense for Political Affairs Elbridge Colby said.\n\n“We do not want to face multiple adversaries at the same time but we have to be prepared together in our various alliances in Asia, in the Middle East, in Europe for that very dire potential contingency, which our diplomacy will seek to avoid. But at the same time we should get ready,” he s",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T22:02:28+00:00",
+    "source": "Telegram: TASS English",
+    "metadata": {
+      "telegramChannel": "tassagency_en",
+      "telegramChannelName": "TASS English",
+      "telegramPostId": "tassagency_en/101935",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/tassagency_en/101935",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:35:16.383Z",
+    "createdAt": "2026-12-20T00:35:16.383Z"
+  },
+  {
+    "id": "tg-tassagency_en-101937",
+    "type": "battle",
+    "title": "The Ukrainian military shelled residential areas in the Donetsk People’s Republi",
+    "description": "The Ukrainian military shelled residential areas in the Donetsk People’s Republic (DPR) 11 times over the past 24 hours, a civilian was killed and five more sustained wounds, the department for documenting Ukraine’s war crimes at the DPR head’s office and government said in a statement.\n\n“Over the past 24-hour period, 11 shelling attacks by Ukraine’s armed formations were registered,” the statement reads adding that a civilian was killed and five more sustained wounds.",
+    "location": {
+      "lat": 48.0159,
+      "lng": 37.8028
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T23:58:33+00:00",
+    "source": "Telegram: TASS English",
+    "metadata": {
+      "telegramChannel": "tassagency_en",
+      "telegramChannelName": "TASS English",
+      "telegramPostId": "tassagency_en/101937",
+      "bias": "pro-russian",
+      "weight": 2,
+      "telegramUrl": "https://t.me/tassagency_en/101937",
+      "region": "Donetsk Oblast"
+    },
+    "lastUpdated": "2026-12-20T00:35:16.383Z",
+    "createdAt": "2026-12-20T00:35:16.383Z"
+  },
+  {
+    "id": "tg-DeepStateUA-24278",
+    "type": "strategic",
+    "title": "🪖 🇺🇦&nbsp;Deep State Digest: 19 грудня",
+    "description": "🪖 🇺🇦&nbsp;Deep State Digest: 19 грудня\n\n✈️&nbsp;Нідерланди планують долучитися до ремонту українських F-16 із весни 2027 року через затримки в Бельгії, де понад 20 винищувачів чекають на обслуговування.\n\n🌾&nbsp;Уряд до 30 червня 2027 року спростив вимоги до зберігання пестицидів та агрохімікатів (до 300 тонн на склад) через російські удари.\n\n💰&nbsp;біломосковія у 2027 році збільшить витрати на оборону та силовиків майже на &#036;378 млн — до близько &#036;3,23 млрд, що становить понад 16% б",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:25:10+00:00",
+    "source": "Telegram: DeepState UA",
+    "metadata": {
+      "telegramChannel": "DeepStateUA",
+      "telegramChannelName": "DeepState UA",
+      "telegramPostId": "DeepStateUA/24278",
+      "bias": "pro-ukrainian",
+      "weight": 1,
+      "telegramUrl": "https://t.me/DeepStateUA/24278",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:35:53.170Z",
+    "createdAt": "2026-12-20T00:35:53.170Z"
+  },
+  {
+    "id": "tg-ssternenko-67467",
+    "type": "strike",
+    "title": "Дронова безпека у Бєлгородській, Ростовській, Саратовській, Тамбовській, Пензенс",
+    "description": "Дронова безпека у Бєлгородській, Ростовській, Саратовській, Тамбовській, Пензенській, Нижньогородській, Курській, Самарській, Ульяновській, Брянській, Рязанській та Владимирській областях, а також у Краснодарському краї та Мордовії.\n\nТривога також у Криму та тимчасово окупованих частинах Луганської, Херсонської, Запорізької та Донецької областей. Ворог повідомляє про велику кількість дронів на Луганщині та в напрямку Кримського мосту. \n\n😈 Мапа безпеки (оновлена): deepstrike.com.ua",
+    "location": {
+      "lat": 48.0159,
+      "lng": 37.8028
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:08:35+00:00",
+    "source": "Telegram: Sternenko",
+    "metadata": {
+      "telegramChannel": "ssternenko",
+      "telegramChannelName": "Sternenko",
+      "telegramPostId": "ssternenko/67467",
+      "bias": "pro-ukrainian",
+      "weight": 1,
+      "telegramUrl": "https://t.me/ssternenko/67467",
+      "region": "Donetsk Oblast"
+    },
+    "lastUpdated": "2026-12-20T00:35:56.678Z",
+    "createdAt": "2026-12-20T00:35:56.678Z"
+  },
+  {
+    "id": "tg-ukrpravda_news-88199",
+    "type": "strategic",
+    "title": "🏗️ Росіяни будують обʼїзний автошлях замість однієї із колій на вцілілій частин",
+    "description": "🏗️ Росіяни будують обʼїзний автошлях замість однієї із колій на вцілілій частині Керченського мосту – OSINT\n\nЗа інформацією аналітиків OSINT-проєкту \"Абсолютно надійне джерело\", росіяни зняли одну із залізничний колій на вцілілій частині мосту та прокладають на її місці обʼїзну дорогу для автотранспорту.\n\n\"Кількість техніки з боку Тамані доволі велика. Поїзди рухаються через міст, але відчуття, що їх запускають з мінімальним навантаженням. Загалом, міст стоїть. Поки-що\", – прокоментували зображ",
+    "location": {
+      "lat": 48.5,
+      "lng": 37
+    },
+    "status": "developing",
+    "severity": 5,
+    "startDate": "2026-12-19T21:15:49+00:00",
+    "source": "Telegram: Ukrainska Pravda",
+    "metadata": {
+      "telegramChannel": "ukrpravda_news",
+      "telegramChannelName": "Ukrainska Pravda",
+      "telegramPostId": "ukrpravda_news/88199",
+      "bias": "pro-ukrainian",
+      "weight": 1,
+      "telegramUrl": "https://t.me/ukrpravda_news/88199",
+      "region": "Unspecified"
+    },
+    "lastUpdated": "2026-12-20T00:36:00.183Z",
+    "createdAt": "2026-12-20T00:36:00.183Z"
+  },
+  {
     "id": "tg-rybar-85456",
     "type": "strike",
     "title": "📝Противоядие от собственного яда📝",
@@ -66323,530 +66973,5 @@
     },
     "lastUpdated": "2026-12-13T15:43:19.223Z",
     "createdAt": "2026-12-13T15:43:19.223Z"
-  },
-  {
-    "id": "tg-shot_shot-103098",
-    "type": "civilian_attack",
-    "title": "Легковушка пробила ограждение и чуть не вылетела в Москву-реку на юге столицы.",
-    "description": "Легковушка пробила ограждение и чуть не вылетела в Москву-реку на юге столицы.\n\nКак рассказали SHOT очевидцы, пару часов назад они услышали визг шин и гул мотора в районе Новоданиловской набережной. После этого послышался глухой удар, и местные жители увидели легковушку, частично повисшую над Москвой-рекой. Судя по всему, водитель не справился с управлением, пробил ограждение и чуть не вылетел в реку. Точной информации о пострадавших в данный момент нет.\n\n#SHOT #Происшествия\n\n☺&nbsp;Подписаться ",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:34:25+00:00",
-    "source": "Telegram: SHOT",
-    "metadata": {
-      "telegramChannel": "shot_shot",
-      "telegramChannelName": "SHOT",
-      "telegramPostId": "shot_shot/103098",
-      "bias": "pro-russian",
-      "weight": 3,
-      "telegramUrl": "https://t.me/shot_shot/103098",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:19.265Z",
-    "createdAt": "2026-12-13T01:52:19.265Z"
-  },
-  {
-    "id": "tg-intelslava-99626",
-    "type": "battle",
-    "title": "🇺🇦🇷🇺⚡️ — 12 people were injured in a Ukrainian Armed Forces attack on the to",
-    "description": "🇺🇦🇷🇺⚡️ — 12 people were injured in a Ukrainian Armed Forces attack on the town of Valuyki in Belgorod Oblast and are receiving medical assistance, the regional governor said.  @IntelSlava  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
-    "location": {
-      "lat": 50.5945,
-      "lng": 36.5872
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:41:14+00:00",
-    "source": "Telegram: Intel Slava Z",
-    "metadata": {
-      "telegramChannel": "intelslava",
-      "telegramChannelName": "Intel Slava Z",
-      "telegramPostId": "intelslava/99626",
-      "bias": "pro-russian",
-      "weight": 3,
-      "telegramUrl": "https://t.me/intelslava/99626",
-      "region": "Belgorod Oblast"
-    },
-    "lastUpdated": "2026-12-13T01:52:20.999Z",
-    "createdAt": "2026-12-13T01:52:20.999Z"
-  },
-  {
-    "id": "tg-boris_rozhin-236760",
-    "type": "strike",
-    "title": "На авиасалоне в Чжухае китайская аэрокосмическая корпорация CASIC представила ви",
-    "description": "На авиасалоне в Чжухае китайская аэрокосмическая корпорация CASIC представила видение современной интегрированной системы противовоздушной и противоракетной обороны, где средства обнаружения, управления и поражения работают как единый организм.\n\n@china3army",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:45:06+00:00",
-    "source": "Telegram: Colonel Cassad",
-    "metadata": {
-      "telegramChannel": "boris_rozhin",
-      "telegramChannelName": "Colonel Cassad",
-      "telegramPostId": "boris_rozhin/236760",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/boris_rozhin/236760",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:26.177Z",
-    "createdAt": "2026-12-13T01:52:26.177Z"
-  },
-  {
-    "id": "tg-boris_rozhin-236761",
-    "type": "strike",
-    "title": "На выставке «Интерполитех‑2026» показали робототехнический комплекс (РТК) с моду",
-    "description": "На выставке «Интерполитех‑2026» показали робототехнический комплекс (РТК) с модулем для инженерных работ.\n\nРТК применяют для установки каркасно‑модульных инженерных конструкций (КМИК)&nbsp;они защищают маршруты военной техники от БПЛА. \n\nВ состав КМИК входят противодроновая сеть, винтовые сваи и оголовники с тросовой фиксацией.\nКомплекс оснащён сменными модулями&nbsp;для бурения грунта и вкручивания свай. Его используют для инженерных (бурение, земляные работы, вывоз грунта) и логистических зада",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:03:01+00:00",
-    "source": "Telegram: Colonel Cassad",
-    "metadata": {
-      "telegramChannel": "boris_rozhin",
-      "telegramChannelName": "Colonel Cassad",
-      "telegramPostId": "boris_rozhin/236761",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/boris_rozhin/236761",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:26.177Z",
-    "createdAt": "2026-12-13T01:52:26.177Z"
-  },
-  {
-    "id": "tg-boris_rozhin-236762",
-    "type": "strike",
-    "title": "Оптоволоконщики ГВ \"Южная\" продолжают инспектировать складские помещения в Дружк",
-    "description": "Оптоволоконщики ГВ \"Южная\" продолжают инспектировать складские помещения в Дружковке. \n\nНа этот раз в ангаре на окраине города обнаружена РСЗО БМ-21 \"Град\" ВСУ. В результате серии ударов установка уничтожена. Последний дрон фиксирует уничтожение РСЗО и дополнительно забирает тяжелый гексакоптер противника.\n\nГеопривязка\n\n@lost_armour",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:33:01+00:00",
-    "source": "Telegram: Colonel Cassad",
-    "metadata": {
-      "telegramChannel": "boris_rozhin",
-      "telegramChannelName": "Colonel Cassad",
-      "telegramPostId": "boris_rozhin/236762",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/boris_rozhin/236762",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:26.177Z",
-    "createdAt": "2026-12-13T01:52:26.177Z"
-  },
-  {
-    "id": "tg-boris_rozhin-236763",
-    "type": "strategic",
-    "title": "ГРУДА ПЕПЛА И ПЛАТЫ: ОЧЕРЕДНОЙ РАЗГРОМ ТЕХНИКИ И РОБОТОВ ВСУ.",
-    "description": "ГРУДА ПЕПЛА И ПЛАТЫ: ОЧЕРЕДНОЙ РАЗГРОМ ТЕХНИКИ И РОБОТОВ ВСУ.\n\nЛюбая попытка противника использовать колесную или беспилотную технику в зоне контроля заканчивается одинаково — превращением в искореженный металлолом. На свежих кадрах — закономерный итог планомерной зачистки.\n\nНа этот раз под точный удар попала очередная партия вражеских ресурсов. В дымящийся остов превратился пикап боевиков, а следом на свалку отправились сразу три наземных роботизированных комплекса. Хваленая электроника снова о",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T23:02:01+00:00",
-    "source": "Telegram: Colonel Cassad",
-    "metadata": {
-      "telegramChannel": "boris_rozhin",
-      "telegramChannelName": "Colonel Cassad",
-      "telegramPostId": "boris_rozhin/236763",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/boris_rozhin/236763",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:26.177Z",
-    "createdAt": "2026-12-13T01:52:26.177Z"
-  },
-  {
-    "id": "tg-boris_rozhin-236764",
-    "type": "civilian_attack",
-    "title": "Власти Финляндии намерены построить оборонительные укрепления на отдельных участ",
-    "description": "Власти Финляндии намерены построить оборонительные укрепления на отдельных участках границы с Россией — командующий сухопутными силами страны \n\n\"План предусматривает создание нескольких оборонительных зон, в том числе с противотанковыми рвами, заграждениями и системами вооружений\", — отметил Паси Вялимяки.",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T23:33:01+00:00",
-    "source": "Telegram: Colonel Cassad",
-    "metadata": {
-      "telegramChannel": "boris_rozhin",
-      "telegramChannelName": "Colonel Cassad",
-      "telegramPostId": "boris_rozhin/236764",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/boris_rozhin/236764",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:26.177Z",
-    "createdAt": "2026-12-13T01:52:26.177Z"
-  },
-  {
-    "id": "tg-RVvoenkor-129061",
-    "type": "strike",
-    "title": "‼️🇪🇪🏴‍☠В Эстонии уже 10 дней ищут подозреваемого во второй попытке атаки на о",
-    "description": "‼️🇪🇪🏴‍☠В Эстонии уже 10 дней ищут подозреваемого во второй попытке атаки на оборонный завод, производящий дроны и системы разведки, - ERR.\n\n▪️Личность разыскиваемого так и не установлена. Новый инцидент может быть связан с попыткой поджога этого же завода Threod Systems 14 ноября.\n⚠️Подписаться на RV: MAX | t.me/RVvoenkor",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:13:02+00:00",
-    "source": "Telegram: Operation Z (RV)",
-    "metadata": {
-      "telegramChannel": "RVvoenkor",
-      "telegramChannelName": "Operation Z (RV)",
-      "telegramPostId": "RVvoenkor/129061",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/RVvoenkor/129061",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:29.727Z",
-    "createdAt": "2026-12-13T01:52:29.727Z"
-  },
-  {
-    "id": "tg-voenkorKotenok-78816",
-    "type": "strategic",
-    "title": "Жидобандеровец (с) Олег Тягнибок, один из главарей \"Свободы\" (запрещена в РФ), п",
-    "description": "Жидобандеровец (с) Олег Тягнибок, один из главарей \"Свободы\" (запрещена в РФ), получил ранение в ходе удара ВС РФ на Запорожском направлении. Выложил фото из больницы. Не написал, в какой. Опасается прилёта туда. \n\nПодпишись в MAX\n@voenkorKotenok",
-    "location": {
-      "lat": 47.8388,
-      "lng": 35.1396
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:09:40+00:00",
-    "source": "Telegram: Voenkor Kotenok",
-    "metadata": {
-      "telegramChannel": "voenkorKotenok",
-      "telegramChannelName": "Voenkor Kotenok",
-      "telegramPostId": "voenkorKotenok/78816",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/voenkorKotenok/78816",
-      "region": "Zaporizhia Oblast"
-    },
-    "lastUpdated": "2026-12-13T01:52:31.462Z",
-    "createdAt": "2026-12-13T01:52:31.462Z"
-  },
-  {
-    "id": "tg-milinfolive-184691",
-    "type": "strike",
-    "title": "Украинская турель Sky Sentinel на опоре моста через Днепр в Днепропетровске.   К",
-    "description": "Украинская турель Sky Sentinel на опоре моста через Днепр в Днепропетровске.   Как и предполагалось, ВСУ используют их в роли последнего эшелона обороны от российских дронов-камикадзе, уже подлетающих к своей цели.  Военный Осведомитель",
-    "location": {
-      "lat": 48.4647,
-      "lng": 35.0462
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:12:01+00:00",
-    "source": "Telegram: Military Informant",
-    "metadata": {
-      "telegramChannel": "milinfolive",
-      "telegramChannelName": "Military Informant",
-      "telegramPostId": "milinfolive/184691",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/milinfolive/184691",
-      "region": "Dnipropetrovsk Oblast"
-    },
-    "lastUpdated": "2026-12-13T01:52:33.184Z",
-    "createdAt": "2026-12-13T01:52:33.184Z"
-  },
-  {
-    "id": "tg-swodki-640572",
-    "type": "battle",
-    "title": "Ковель на Волыни принимает БпЛА в вечернее время. Не смотря на активную работу м",
-    "description": "Ковель на Волыни принимает БпЛА в вечернее время. Не смотря на активную работу мобильных огневых групп ПеПеО, визиты беспилотных ударных средств ВС РФ на западную Украину стали привычными.\n\nВопрос только в одном — актуальность массированного применения БпЛА-кулака по ключевым транспортным коммуникациям противника важна как никогда. И Бескидский тоннель, и Львовский ж/д узел срочно нуждаются в методичной \"геранизации\". Одиночным атаками раз в неделю принуждение к миру не достигается.   \n\n\"Военкор",
-    "location": {
-      "lat": 49.8397,
-      "lng": 24.0297
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:05:07+00:00",
-    "source": "Telegram: SWODKI",
-    "metadata": {
-      "telegramChannel": "swodki",
-      "telegramChannelName": "SWODKI",
-      "telegramPostId": "swodki/640572",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/swodki/640572",
-      "region": "Lviv Oblast"
-    },
-    "lastUpdated": "2026-12-13T01:52:34.925Z",
-    "createdAt": "2026-12-13T01:52:34.925Z"
-  },
-  {
-    "id": "tg-swodki-640577",
-    "type": "civilian_attack",
-    "title": "🇪🇺🇷🇺 Европа допускает прямые переговоры с Москвой: первые контакты могут сос",
-    "description": "🇪🇺🇷🇺 Европа допускает прямые переговоры с Москвой: первые контакты могут состояться уже на саммите G20 — Politico\n\nПо данным европейских дипломатов, в начале декабря высокопоставленные чиновники ЕС на встрече со спецпредставителями Трампа Джаредом Кушнером и Стивом Уиткоффом дали принципиальное согласие на прямые переговоры с Россией при участии Украины.\n\nВозможность начала диалога с министром иностранных дел России Сергеем Лавровым рассматривается на полях предстоящего саммита G20 во Флорид",
-    "location": {
-      "lat": 50.4501,
-      "lng": 30.5234
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:50:10+00:00",
-    "source": "Telegram: SWODKI",
-    "metadata": {
-      "telegramChannel": "swodki",
-      "telegramChannelName": "SWODKI",
-      "telegramPostId": "swodki/640577",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/swodki/640577",
-      "region": "Kyiv"
-    },
-    "lastUpdated": "2026-12-13T01:52:34.925Z",
-    "createdAt": "2026-12-13T01:52:34.925Z"
-  },
-  {
-    "id": "tg-swodki-640578",
-    "type": "strike",
-    "title": "Кадры эффективной работы «Молнии-ПВО СПП» с техническим зрением в небе над Курск",
-    "description": "Кадры эффективной работы «Молнии-ПВО СПП» с техническим зрением в небе над Курском.\n\nДрон-перехватчик&nbsp;выходит на охоту на низколетящие вражеские дроны с применением боевой части. «Молния-ПВО СПП»работает в автоматическом режиме захвата, сопровождения и донаведения на воздушную цель.\n&nbsp;\nС каждой версией БПЛА «Молния-ПВО» становится умнее и результативнее. Работа в автоматическом режиме - колоссальная помощь пилоту. Дешевизна и эффективность - главные преимущества российского дрона-перехв",
-    "location": {
-      "lat": 51.7373,
-      "lng": 36.1874
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:05:10+00:00",
-    "source": "Telegram: SWODKI",
-    "metadata": {
-      "telegramChannel": "swodki",
-      "telegramChannelName": "SWODKI",
-      "telegramPostId": "swodki/640578",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/swodki/640578",
-      "region": "Kursk Oblast"
-    },
-    "lastUpdated": "2026-12-13T01:52:34.925Z",
-    "createdAt": "2026-12-13T01:52:34.925Z"
-  },
-  {
-    "id": "tg-swodki-640581",
-    "type": "strike",
-    "title": "Кадры поражения четырех реактивных дронов-камикадзе \"Герань-5\" ранних версий укр",
-    "description": "Кадры поражения четырех реактивных дронов-камикадзе \"Герань-5\" ранних версий украинскими зенитными-дронами.",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:50:06+00:00",
-    "source": "Telegram: SWODKI",
-    "metadata": {
-      "telegramChannel": "swodki",
-      "telegramChannelName": "SWODKI",
-      "telegramPostId": "swodki/640581",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/swodki/640581",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:34.925Z",
-    "createdAt": "2026-12-13T01:52:34.925Z"
-  },
-  {
-    "id": "tg-swodki-640585",
-    "type": "strategic",
-    "title": "🤦‍♂️ Спикер парламента Великобритании показал солдата ВСУ (с позывным \"Авдеевск",
-    "description": "🤦‍♂️ Спикер парламента Великобритании показал солдата ВСУ (с позывным \"Авдеевский скороход\")\n\nВ публикации утверждается, что военнослужащий потерял все конечности, а спикер представил его, чтобы убедить украинцев продолжать воевать.",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T23:05:07+00:00",
-    "source": "Telegram: SWODKI",
-    "metadata": {
-      "telegramChannel": "swodki",
-      "telegramChannelName": "SWODKI",
-      "telegramPostId": "swodki/640585",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/swodki/640585",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:34.925Z",
-    "createdAt": "2026-12-13T01:52:34.925Z"
-  },
-  {
-    "id": "tg-SolovievLive-396532",
-    "type": "strategic",
-    "title": "RMF FM: Украина не нужна ЕС ",
-    "description": "RMF FM: Украина не нужна ЕС \n\nПольша и Венгрия препятствуют открытию переговорного кластера по сельскому хозяйству в рамках вступления Украины в Евросоюз. Возражения также высказали Словакия, Чехия, Болгария и Франция, сообщает польская радиостанция RMF FM. Из-за этого формальное открытие переговоров в этом году становится всё менее вероятным.\n\n«Кроме Польши и Венгрии, возражения по аграрному кластеру выразили Словакия, Чехия, Болгария и Франция. Из-за этого формальное открытие переговоров в это",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:14:08+00:00",
-    "source": "Telegram: Solovyov Live",
-    "metadata": {
-      "telegramChannel": "SolovievLive",
-      "telegramChannelName": "Solovyov Live",
-      "telegramPostId": "SolovievLive/396532",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/SolovievLive/396532",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:40.201Z",
-    "createdAt": "2026-12-13T01:52:40.201Z"
-  },
-  {
-    "id": "tg-SolovievLive-396533",
-    "type": "battle",
-    "title": "Хуситы заявили об ударах по нескольким объектам в Саудовской Аравии. По словам п",
-    "description": "Хуситы заявили об ударах по нескольким объектам в Саудовской Аравии. По словам представителя движения «Ансар Алла» Яхьи Сариа, атакован газовый завод Gasco, снабжающий Эр-Рияд, — после попадания на предприятии начался пожар. Также сообщается об ударе по финансовому центру имени короля Абдаллы в Эр-Рияде.\n\nЕщё одной целью, по заявлению хуситов, стала насосная станция нефтепровода «Восток — Запад». Кроме того, движение сообщило об ударах по штабу и жилым помещениям пограничной службы Саудовской Ар",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:22:33+00:00",
-    "source": "Telegram: Solovyov Live",
-    "metadata": {
-      "telegramChannel": "SolovievLive",
-      "telegramChannelName": "Solovyov Live",
-      "telegramPostId": "SolovievLive/396533",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/SolovievLive/396533",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:40.202Z",
-    "createdAt": "2026-12-13T01:52:40.202Z"
-  },
-  {
-    "id": "tg-SolovievLive-396535",
-    "type": "strategic",
-    "title": "🖥️ Около 80 стран хотели бы присутствовать на саммите G20, но к представителям ",
-    "description": "🖥️ Около 80 стран хотели бы присутствовать на саммите G20, но к представителям сообщества на встрече присоединятся только 14 государств, заявил Трамп.\n\n«У нас полный состав. Да, у нас отличная группа в Майами. У нас всё это происходит. У нас топ-20 стран. И ещё 14 других, которые попросили включить их в клуб — это беспрецедентно. Мы решили разрешить: могло быть ещё 70 или 80 стран, но мы допустили 14, так что они приедут вдобавок к этим 20. И будет обсуждаться много хороших тем».\n\n🇷🇺 Не загру",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:08:45+00:00",
-    "source": "Telegram: Solovyov Live",
-    "metadata": {
-      "telegramChannel": "SolovievLive",
-      "telegramChannelName": "Solovyov Live",
-      "telegramPostId": "SolovievLive/396535",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/SolovievLive/396535",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:40.202Z",
-    "createdAt": "2026-12-13T01:52:40.202Z"
-  },
-  {
-    "id": "tg-SolovievLive-396537",
-    "type": "battle",
-    "title": "🖥️ Дональд Трамп в ответ на приглашение просроченного заявил, что готов посетит",
-    "description": "🖥️ Дональд Трамп в ответ на приглашение просроченного заявил, что готов посетить Украину только после установления там мира. \n\n«Я воспользуюсь его предложением. Я как-нибудь съезжу. Как только наступит мир, я поеду. Он должен заключить мир. В среднем 25 тысяч, в основном солдаты, гибнут каждый месяц. Мы этого не хотим».\n\n🇷🇺 Не загружается видео? Смотри в Мах&#33;",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:54:18+00:00",
-    "source": "Telegram: Solovyov Live",
-    "metadata": {
-      "telegramChannel": "SolovievLive",
-      "telegramChannelName": "Solovyov Live",
-      "telegramPostId": "SolovievLive/396537",
-      "bias": "pro-russian",
-      "weight": 2,
-      "telegramUrl": "https://t.me/SolovievLive/396537",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:52:40.202Z",
-    "createdAt": "2026-12-13T01:52:40.202Z"
-  },
-  {
-    "id": "tg-operativnoZSU-228398",
-    "type": "strike",
-    "title": "Компанія-виробник ракето-дронів «Барс», що базується у Німеччині, повідомляє про",
-    "description": "Компанія-виробник ракето-дронів «Барс», що базується у Німеччині, повідомляє про кібератаку та стеження за своїми виробничими спроможностями\n\nПовідомляється, що спочатку хакери завдали удару по серверу компанії та почалась відправка фішінгових листів. Після цього сталось фотографування виробничого обʼєкту та авто поруч з виробництвом, що призвело до затримання підозрілої людини. \n\nЗадля уникнення зайвої уваги до себе, підприємство не надає жодної публічної інформації стосовно власного виробництв",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T21:34:32+00:00",
-    "source": "Telegram: Operativno ZSU",
-    "metadata": {
-      "telegramChannel": "OperativnoZSU",
-      "telegramChannelName": "Operativno ZSU",
-      "telegramPostId": "operativnoZSU/228398",
-      "bias": "pro-ukrainian",
-      "weight": 1,
-      "telegramUrl": "https://t.me/operativnoZSU/228398",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:53:40.348Z",
-    "createdAt": "2026-12-13T01:53:40.348Z"
-  },
-  {
-    "id": "tg-operativnoZSU-228399",
-    "type": "strike",
-    "title": "🇯🇵Японія оголошує про рекордні видатки на оборону в сумі &#036;411 млрд, — NBC",
-    "description": "🇯🇵Японія оголошує про рекордні видатки на оборону в сумі &#036;411 млрд, — NBC\n\nУ п’ятницю прем’єр-міністр Японії Санае Такаїчі оголосила про плани виділити 66,3 трлн ієн (&#036;411 млрд) на збройні сили країни протягом наступних п’яти років — це рекордна сума, яка приблизно на 50 % перевищує поточний бюджет. При цьому ще близько &#036;150 млрд будуть виділені на посилення військового виробництва.\n\nЦей бюджетний план є частиною ширшої стратегії безпеки та оборони, спрямованої на подальше зміцн",
-    "location": {
-      "lat": 48.5,
-      "lng": 37
-    },
-    "status": "developing",
-    "severity": 5,
-    "startDate": "2026-12-12T22:10:06+00:00",
-    "source": "Telegram: Operativno ZSU",
-    "metadata": {
-      "telegramChannel": "OperativnoZSU",
-      "telegramChannelName": "Operativno ZSU",
-      "telegramPostId": "operativnoZSU/228399",
-      "bias": "pro-ukrainian",
-      "weight": 1,
-      "telegramUrl": "https://t.me/operativnoZSU/228399",
-      "region": "Unspecified"
-    },
-    "lastUpdated": "2026-12-13T01:53:40.348Z",
-    "createdAt": "2026-12-13T01:53:40.348Z"
   }
 ]
